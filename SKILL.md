@@ -88,7 +88,7 @@ An ADR belongs to the git repository the decision was made in, not necessarily t
 you're sitting in. Some working directories intentionally host more than one repo (e.g. a
 harness/tooling directory with a separately-versioned sub-project inside it) — walk up from
 the changed files to the nearest `.git` to find the right root, and check that root's own
-CLAUDE.md for repo-specific conventions before assuming.
+AGENTS.md for repo-specific conventions before assuming.
 
 Look for an existing ADR log at that root: check both `docs/adr/` and `docs/decisions/`
 (projects use either name). If both exist, ask the user which one is authoritative rather
@@ -207,7 +207,7 @@ to fold it into the same commit as the implementation.
   requirement may cite a related ADR under Traceability, and an ADR's Context may cite the
   requirement that drove it — cross-reference rather than duplicate.
 - **`docs-sync`**: after an arc42 doc or ADR log changes, `docs-sync` is the right skill to
-  check whether README/CLAUDE.md navigation needs updating — this skill only owns the
+  check whether README/AGENTS.md navigation needs updating — this skill only owns the
   architecture artifacts themselves.
 - **`council`**: `council` runs multi-agent critique over an already-finished, written
   deliverable. This skill's Socratic dialogue happens *during* design, single-agent, before
